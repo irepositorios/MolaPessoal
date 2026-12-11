@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MolaPessoal</string>
+    <string name="title_activity_main">MolaPessoal</string>
+    <string name="package_name">com.molapessoal.app</string>
+    <string name="custom_url_scheme">com.molapessoal.app</string>
+</resources>

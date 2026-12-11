@@ -1,0 +1,6 @@
+{
+  "name": "MolaPessoal",
+  "description": "Carteira e gestão de recursos pessoais estilo e-Mola para controlo individual de saldos, gastos, cofres e orçamentos, pronta para Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
